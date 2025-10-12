@@ -7,7 +7,7 @@ const Javascript = () => {
     return (
         <div>
           <Header/>
-          <MainContent NamePage="HTML" Designer="HAYA"/>
+          <MainContent NamePage="JAVASCRIPT" Designer="HAYA"/>
           <Footer/>
 
         </div>

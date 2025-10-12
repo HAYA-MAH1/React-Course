@@ -3,7 +3,7 @@ import { Link, NavLink } from "react-router";
 import './Header.css'
 const Header = () => {
   return (
-    <div>
+    <div className="myHeader">
         <header className="hide-when-mobile HAYA">
     <h1><Link to="/">React Course</Link></h1>
     <ul className="flex">
@@ -65,7 +65,7 @@ const Header = () => {
       </li>
     </ul>
   </header>
-  <header className="show-when-mobile">
+  <header className="show-when-mobile HAYA">
     <h1>React Course</h1>
     <label className="absolute" htmlFor="burger">
       <i className="fas fa-bars" />
